@@ -9,10 +9,10 @@ Solved LeetCode problems for **[Arun_001_AU](https://leetcode.com/u/Arun_001_AU/
 ![C++](https://img.shields.io/badge/C%2B%2B-552%20solved-00599C?logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-40%20solved-ED8B00?logo=openjdk&logoColor=white)
 ![Contest Rating](https://img.shields.io/badge/Contest%20Rating-1470-blue)
-![Streak](https://img.shields.io/badge/Max%20Streak-148%20days-orange)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03-lightgrey)
+![Streak](https://img.shields.io/badge/Max%20Streak-156%20days-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04-lightgrey)
 
-> **582 / 4,129** problems solved (7 currently attempting) · 100 topic folders in this repo · profile rank **163,893** · contest rating **1,470**.
+> **582 / 4,129** problems solved (7 currently attempting) · 100 topic folders in this repo · profile rank **160,210** · contest rating **1,470**.
 
 ---
 
@@ -41,9 +41,9 @@ Solved LeetCode problems for **[Arun_001_AU](https://leetcode.com/u/Arun_001_AU/
 | ☕ Java                     | **40** problems                                                      |
 | 🔁 Solved in both languages | **16** problems                                                      |
 | 🏆 Contest rating           | **1,470** (2 contests attended)                                      |
-| 🌐 Site rank                | **163,893**                                                          |
+| 🌐 Site rank                | **160,210**                                                          |
 | 🎖️ Badges                  | **3** — most recent: _200 Days Badge 2026_                           |
-| 🔥 Activity (past year)     | **2,337** submissions · **227** active days · **148**-day max streak |
+| 🔥 Activity (past year)     | **2,353** submissions · **235** active days · **156**-day max streak |
 
 ---
 
