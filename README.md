@@ -10,8 +10,8 @@ Solved LeetCode problems for **[Arun_001_AU](https://leetcode.com/u/Arun_001_AU/
 ![Java](https://img.shields.io/badge/Java-40%20solved-ED8B00?logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1%20solved-3776AB?logo=python&logoColor=white)
 ![Contest Rating](https://img.shields.io/badge/Contest%20Rating-1470-blue)
-![Streak](https://img.shields.io/badge/Max%20Streak-158%20days-orange)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--06-lightgrey)
+![Streak](https://img.shields.io/badge/Max%20Streak-159%20days-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--07-lightgrey)
 
 > **587 / 4,137** problems solved (7 currently attempting) · 100 topic folders in this repo · profile rank **156,819** · contest rating **1,470**.
 
@@ -45,7 +45,7 @@ Solved LeetCode problems for **[Arun_001_AU](https://leetcode.com/u/Arun_001_AU/
 | 🏆 Contest rating         | **1,470** (2 contests attended)                                      |
 | 🌐 Site rank              | **156,819**                                                          |
 | 🎖️ Badges                | **3** — most recent: _200 Days Badge 2026_                           |
-| 🔥 Activity (past year)   | **2,362** submissions · **237** active days · **158**-day max streak |
+| 🔥 Activity (past year)   | **2,364** submissions · **238** active days · **159**-day max streak |
 
 ---
 
