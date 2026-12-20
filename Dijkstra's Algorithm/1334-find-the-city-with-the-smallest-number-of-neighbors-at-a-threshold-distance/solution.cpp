@@ -90,3 +90,56 @@ public:
         return ct; 
     }
 };*/
+
+
+// ---- submission 2026-12-20 21:59:34 ----
+
+class Solution {
+public:
+    int findTheCity(int n, vector<vector<int>>& edges, int dt) {
+         vector<vector<int>>dist(n,vector<int>(n,INT_MAX));
+        for (const auto& edge : edges) {
+            int f = edge[0];
+            int t = edge[1];
+            int w = edge[2];
+            dist[f][t]=min(dist[f][t],w);
+            dist[t][f]=min(dist[t][f],w);
+         }
+         for(int i=0;i<n;i++)
+         {
+            dist[i][i]=0;
+         }
+         for(int i=0;i<n;i++)
+         {
+            for(int j=0;j<n;j++)
+            {
+                for(int k=0;k<n;k++)
+                {
+                    if(dist[j][i]!=INT_MAX&&dist[i][k]!=INT_MAX)
+                    {
+                        dist[j][k]=min(dist[j][k],dist[j][i]+dist[i][k]);
+                    }
+                }
+            }
+         }
+         int idx=0;
+         int ans=INT_MAX;
+         int cnt=0;
+         for(int i=n-1;i>=0;i--)
+         {
+            cnt=0;
+            for(int j=n-1;j>=0;j--)
+            {
+                if(dist[i][j]<=dt)
+                    cnt++;
+            }
+            if(cnt<ans)
+            {
+                ans=cnt;
+                idx=i;
+            }
+         }
+         return idx;
+
+    }
+};
